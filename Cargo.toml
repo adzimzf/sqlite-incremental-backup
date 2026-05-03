@@ -1,0 +1,20 @@
+[package]
+name = "sqlite-backup"
+version = "0.1.0"
+edition = "2021"
+description = "Production-ready SQLite incremental backup tool"
+
+[dependencies]
+rusqlite = { version = "0.31", features = ["backup", "bundled"] }
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+zstd = "0.13"
+blake3 = "1"
+thiserror = "1"
+log = "0.4"
+env_logger = "0.11"
+fs2 = "0.4"
+byteorder = "1"
+tempfile = "3"
